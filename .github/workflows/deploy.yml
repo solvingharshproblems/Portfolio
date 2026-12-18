@@ -1,0 +1,36 @@
+name: Deploy portfolio
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: portfolio-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      VERCEL_PROJECT_ID: prj_nTyjFdZ9oLwPlvrx4CZwE5cPPVNG
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: 24
+      - name: Install Vercel CLI
+        run: npm install --global vercel@69.5.0 --no-audit --no-fund
+      - name: Authenticate with Vercel
+        uses: vercel/authenticate-cli-action@1d60c0e74a487523ecfe0345df7d8045e187d70a # v1.0.0
+        with:
+          team: team_yMqqAmPA7iRFuM6EoTRNaJLl
+          policy: pol_4db8eee4-4661-42c6-af15-570f30d3820f
+      - name: Publish production site
+        run: vercel deploy --prod --yes
