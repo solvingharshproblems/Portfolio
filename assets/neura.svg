@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Helvetica,Arial,sans-serif" fill="#292e41">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dy="9" stdDeviation="11" flood-opacity=".16"/></filter>
+    <linearGradient id="area" x2="0" y2="1"><stop stop-color="#96a9f3" stop-opacity=".55"/><stop offset="1" stop-color="#96a9f3" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="#e7e5dd"/>
+  <g filter="url(#shadow)">
+    <rect x="43" y="40" width="514" height="400" rx="11" fill="white"/>
+    <path d="M54 40h112v400H54q-11 0-11-11V51q0-11 11-11" fill="#f6f7fb"/>
+  </g>
+  <path d="M60 70q12 0 12-13 0 13 12 13-12 0-12 13 0-13-12-13" fill="#476ae3"/>
+  <text x="90" y="75" font-size="17" font-weight="bold">Neura</text>
+  <rect x="52" y="102" width="106" height="27" rx="5" fill="#e6ebff"/>
+  <g font-size="12" fill="#687184"><text x="79" y="120" fill="#3455c0">Overview</text><text x="79" y="155">Roadmap</text><text x="79" y="190">Problems</text><text x="79" y="225">Mentor</text></g>
+  <path stroke="#9099b2" fill="none" stroke-width="1.6" d="M61 111h10v10H61zm0 35h10v9H61zm5 0v9m-5 26h10m-10 4h10m-10 4h7m-7 29h10v7h-7l-3 3z"/>
+  <text x="187" y="83" font-weight="bold" font-size="19">Study dashboard</text>
+  <rect x="445" y="63" width="92" height="24" rx="4" fill="#5073dd"/>
+  <text x="491" y="79" font-size="11" fill="white" text-anchor="middle">Ask Neura</text>
+  <g fill="#fff" stroke="#e8eaf1" stroke-width="1.5">
+    <rect x="186" y="111" width="211" height="148" rx="7"/><rect x="409" y="111" width="128" height="148" rx="7"/>
+    <rect x="186" y="273" width="125" height="146" rx="7"/><rect x="323" y="273" width="214" height="146" rx="7"/>
+  </g>
+  <g font-size="12" font-weight="bold"><text x="201" y="137">Problems solved</text><text x="425" y="137">DSA progress</text><text x="200" y="299">Activity</text><text x="337" y="299">Learning roadmap</text></g>
+  <path stroke="#e8eaf1" d="M201 166h180m-180 30h180m-180 30h180"/>
+  <path d="M202 219l26-24 24 8 24-27 27 17 24-10 26-25 28 9v71H202" fill="url(#area)"/>
+  <path d="M202 219l26-24 24 8 24-27 27 17 24-10 26-25 28 9" stroke="#6584db" stroke-width="3" fill="none"/>
+  <g fill="none" stroke-width="9"><circle cx="473" cy="198" r="35" stroke="#e5eafa"/><circle cx="473" cy="198" r="35" stroke="#5a80e0" stroke-dasharray="165 55" transform="rotate(-90 473 198)"/></g>
+  <text x="473" y="204" text-anchor="middle" font-size="16" font-weight="bold">75%</text>
+  <path d="M205 394v-29m15 29v-64m15 64v-47m15 47v-26m15 26v-54m15 54v-39m15 39v-74" stroke="#7997e4" stroke-width="8"/>
+  <g font-size="12"><text x="358" y="331">Arrays and strings</text><text x="358" y="362">Trees and graphs</text><text x="358" y="393">Dynamic programming</text></g>
+  <circle cx="343" cy="327" r="6" fill="#72bea8"/><circle cx="343" cy="358" r="6" fill="#efbd64"/><circle cx="343" cy="389" r="6" fill="#adb8d7"/>
+</svg>

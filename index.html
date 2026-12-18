@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Harsh Kumar | Software Developer</title>
+  <meta name="description" content="Harsh Kumar’s developer portfolio. Explore WatchLog, Neura, and CodeForge, my work in machine learning, cloud infrastructure, and developer tools.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home">Harsh Kumar</a>
+      <nav aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <a href="https://drive.google.com/file/d/17JvB7-0a4zN2wo87-7b4nuQqIDpbHWW6/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM13 2v7h7M8 13h8m-8 4h6"/></svg>Resume
+        </a>
+        <button id="theme" type="button" aria-label="Switch to dark theme">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14A9.2 9.2 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="home" aria-labelledby="intro">
+      <div class="intro">
+        <h1 id="intro">Hey, I’m Harsh.<br>I build reliable software.</h1>
+        <p>Computer science student focused on machine learning, cloud infrastructure, and developer tools.</p>
+        <div class="buttons">
+          <a href="#projects" class="button primary">View Projects</a>
+          <a href="#contact" class="button">Get in Touch</a>
+        </div>
+      </div>
+      <div class="profile">
+        <img src="assets/harsh.webp" width="810" height="1129" alt="Harsh Kumar" fetchpriority="high">
+        <span class="status">Open to opportunities</span>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="work-title">
+      <h2 id="work-title">Featured projects</h2>
+      <div class="cards">
+        <article>
+          <img src="assets/watchlog.svg" alt="" width="600" height="480">
+          <div class="card-body">
+            <h3>WatchLog</h3>
+            <span class="tags">Deep Learning · Time Series</span>
+            <button type="button" class="view" data-detail="watchlog" aria-haspopup="dialog" aria-label="View Project, WatchLog">View Project <span>↗</span></button>
+          </div>
+        </article>
+        <article>
+          <img src="assets/neura.svg" alt="" width="600" height="480">
+          <div class="card-body">
+            <h3>Neura</h3>
+            <span class="tags">RAG · Transformers · NLP</span>
+            <button type="button" class="view" data-detail="neura" aria-haspopup="dialog" aria-label="View Project, Neura">View Project <span>↗</span></button>
+          </div>
+        </article>
+        <article>
+          <img src="assets/codeforge.svg" alt="" width="600" height="480">
+          <div class="card-body">
+            <h3>CodeForge</h3>
+            <span class="tags">LLMs · Static Analysis · Python</span>
+            <button type="button" class="view" data-detail="codeforge" aria-haspopup="dialog" aria-label="View Project, CodeForge">View Project <span>↗</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <p>I’m Harsh Kumar, a computer science and engineering student at Manipal University Jaipur (2024–2028), with a GPA of 9.18/10. I’m interested in how software fails and how machine learning can help engineers catch problems early.</p>
+      <p>During my internship with the Cloud Group at the Centre for Railway Information Systems (CRIS), I studied how Indian Railways deploys software and keeps its systems running when parts of the infrastructure fail.</p>
+      <div class="credentials">
+        <div>
+          <h3>Achievements</h3>
+          <ul>
+            <li>Amazon ML Summer School (MLSS)<small>Selected participant · 2026</small></li>
+            <li>Dean’s List Award<small>Academic excellence · Manipal University Jaipur</small></li>
+            <li>Student Excellence Award<small>Achievements outside academics · Manipal University Jaipur</small></li>
+            <li>LeetCode<small>1700+ rating · 800+ problems solved</small></li>
+            <li>Codeforces<small>400+ problems solved</small></li>
+            <li>School Cultural Head Boy<small>Swiss Cottage School · 2023–2024</small></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Certifications</h3>
+          <ul>
+            <li>Design and Analysis of Algorithms<small>NPTEL · 2026</small></li>
+            <li>System Administration<small>Red Hat · 2026</small></li>
+            <li>Getting Started<small>AWS Educate · 2025</small></li>
+            <li>SQL and NoSQL<small>Oracle · 2025</small></li>
+            <li>Coding for Everyone: C and C++<small>UC Santa Cruz via Coursera · 2024</small></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <a class="email" href="mailto:harshtyagii0008@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+        harshtyagii0008@gmail.com
+      </a>
+    </section>
+  </main>
+  <dialog id="watchlog" aria-labelledby="watch-title">
+    <h2 id="watch-title">WatchLog</h2>
+    <h3>Log anomaly detection</h3>
+    <p>A single log entry can look routine even when the sequence around it signals a fault. WatchLog learns patterns in system logs and flags unusual sequences for investigation.</p>
+    <p>I’ve explored how a Transformer can model these sequences to help spot network intrusions and faults in distributed systems.</p>
+    <a class="button primary" target="_blank" rel="noopener noreferrer" href="https://github.com/solvingharshproblems/WatchLog">View repository ↗</a>
+  </dialog>
+  <dialog id="neura" aria-labelledby="neura-title">
+    <h2 id="neura-title">Neura</h2>
+    <h3>AI mentor for data structures and algorithms</h3>
+    <p>Neura helps students practice competitive programming. It can review a student’s code, explain a concept from their notes, and suggest what to study next.</p>
+    <p>I’m combining retrieval-augmented generation with long-term memory so the mentor can draw on earlier sessions and adapt a study plan as the student progresses.</p>
+  </dialog>
+  <dialog id="codeforge" aria-labelledby="forge-title">
+    <h2 id="forge-title">CodeForge</h2>
+    <h3>AI code review assistant</h3>
+    <p>A change to a function can break code elsewhere. CodeForge checks the functions a change calls and the ones that call it, looking for bugs that a review of the diff alone might miss.</p>
+    <p>I compared three ways to give a language model context for a review. Following the call graph let me focus on relevant code while using fewer tokens than a full-codebase review.</p>
+  </dialog>
+</body>
+</html>

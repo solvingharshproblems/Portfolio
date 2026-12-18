@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dy="7" stdDeviation="7" flood-opacity=".13"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m1 1 8 4-8 4" stroke="#575755" stroke-width="1.6" fill="none"/></marker>
+  </defs>
+  <rect width="600" height="480" fill="#e8e5de"/>
+  <text x="300" y="49" font-size="19" text-anchor="middle" font-weight="600" fill="#393a3b">Log anomaly detection</text>
+  <g stroke="#585957" stroke-width="2" fill="#faf9f6" filter="url(#shadow)">
+    <path d="M54 161V96q0-9 9-9h27l11 10h43q8 0 8 8v56q0 8-8 8H62q-8 0-8-8Z"/>
+    <path d="M54 109h98"/>
+    <rect x="236" y="78" width="128" height="104" rx="12"/>
+    <rect x="444" y="87" width="100" height="83" rx="10"/>
+  </g>
+  <g stroke="#575755" stroke-width="2.3" fill="none" marker-end="url(#arrow)">
+    <path d="M161 130h66"/><path d="M373 130h62"/><path d="M494 178v45"/>
+  </g>
+  <g font-size="19" text-anchor="middle" fill="#1f2022"><text x="103" y="146">Logs</text><text x="300" y="137">Model</text></g>
+  <path fill="none" stroke="#d06f52" stroke-width="4" stroke-linejoin="round" d="M457 132h15l8-14 11 29 9-43 10 28h21"/>
+  <g filter="url(#shadow)">
+    <rect x="82" y="232" rx="12" width="550" height="288" fill="#232427"/><path d="M82 263v-19q0-12 12-12h530v31" fill="#fafaf8"/>
+  </g>
+  <circle cx="102" cy="248" r="5" fill="#ed786c"/><circle cx="120" cy="248" r="5" fill="#eaba53"/><circle cx="138" cy="248" r="5" fill="#6ebf6f"/>
+  <g font-size="16" font-family="Menlo,monospace" fill="#d6d7dd">
+    <text x="110" y="302" fill="#9099a7"># inspect log sequences</text>
+    <text x="110" y="332"><tspan fill="#ca9df2">for</tspan> window <tspan fill="#ca9df2">in</tspan> log_stream:</text>
+    <text x="145" y="362">score = model.<tspan fill="#9fc5e6">predict</tspan>(window)</text>
+    <text x="145" y="392"><tspan fill="#ca9df2">if</tspan> score &gt; threshold:</text>
+    <text x="180" y="422"><tspan fill="#9fc5e6">flag</tspan>(window, <tspan fill="#acc995">"anomaly"</tspan>)</text>
+    <text x="110" y="456" fill="#a0c781">› _</text>
+  </g>
+</svg>
